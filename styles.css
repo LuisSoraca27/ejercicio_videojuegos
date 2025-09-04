@@ -299,6 +299,18 @@ section h2 {
     animation: glitch 0.3s ease-in-out;
 }
 
+/* Pixel Art Decoration */
+.header-decoration {
+    margin-top: 15px;
+}
+
+.pixel-art {
+    font-family: monospace;
+    font-size: 1.5em;
+    margin: 0 5px;
+    animation: neonGlow 3s ease-in-out infinite alternate;
+}
+
 /* Footer */
 footer {
     background-color: #0a0a0a;
